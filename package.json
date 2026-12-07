@@ -1,6 +1,6 @@
 {
   "name": "segeda-app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Dummy projekt, který používá @segeda/package přímo z GitHubu (git + SHA)",
   "type": "module",
@@ -8,6 +8,6 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "@segeda/package": "github:segeda/segeda-package#9f9cd1afc32bf38790b1d001bc2783a68b8710da"
+    "@segeda/package": "github:segeda/segeda-package#v1.0.1"
   }
 }
